@@ -1504,7 +1504,7 @@ if st.session_state.current_page == "AI Chat":
                                     records = []
                                     answer = "There are no upcoming assignments for this student."
                             elif isinstance(records, list):
-                                answer = ""
+                                answer = "You have no upcoming assignments." if not records else ""
                             else:
                                 records = []
                                 answer = "There are no upcoming assignments for this student."
